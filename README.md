@@ -1,3 +1,5 @@
+![Ecliptix Book Two Cover](Gemini_Generated_Image_jf24hijf24hijf24.jpeg)
+
 # Ecliptix Book Two
 
 The second volume in the Ecliptix series.
