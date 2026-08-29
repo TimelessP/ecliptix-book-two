@@ -8,9 +8,10 @@ The second volume in the Ecliptix series.
 
 This repository contains the manuscript and supporting materials for **Ecliptix Book Two**.
 
-## Related
+## Series
 
-- [Ecliptix Book One](https://github.com/TimelessP/ecliptix-book-one) — The first volume in the series
+- **Book One** — [Ecliptix](https://github.com/TimelessP/ecliptix-book-one)
+- **Book Two** — [Ecliptix - The Shape of Now](https://github.com/TimelessP/ecliptix-book-two)
 
 ## License
 
