@@ -12,6 +12,7 @@ This repository contains the manuscript and supporting materials for **Ecliptix 
 
 - **Book One** — [Ecliptix](https://github.com/TimelessP/ecliptix-book-one)
 - **Book Two** — [Ecliptix - The Shape of Now](https://github.com/TimelessP/ecliptix-book-two)
+- **Book Three** — [Ecliptix - Same Number Twice](https://github.com/TimelessP/ecliptix-book-three)
 
 ## License
 
