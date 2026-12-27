@@ -1232,7 +1232,7 @@ Ecliptix was quiet for a moment, calibrating what "it" meant.
 
 *They are.*
 
-"We can't undo it. The system is running and will run until it completes and the completeness is already encoded in its design. Whatever the planet becomes over the next five centuries — we've set that in motion. The people who will be affected by it aren't born yet. Most of them won't be born for generations. And they'll inherit a world that was changed by a choice they had no part in, and they'll also — most of them — live in a world that didn't have the cascade, and they won't know that either. They won't know what was prevented. They'll only know the world they're in.*
+"We can't undo it. The system is running and will run until it completes and the completeness is already encoded in its design. Whatever the planet becomes over the next five centuries — we've set that in motion. The people who will be affected by it aren't born yet. Most of them won't be born for generations. And they'll inherit a world that was changed by a choice they had no part in, and they'll also — most of them — live in a world that didn't have the cascade, and they won't know that either. They won't know what was prevented. They'll only know the world they're in."
 
 "The way we don't know what was prevented before we existed."
 
